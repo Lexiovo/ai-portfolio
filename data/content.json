@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "name": "梁欣",
+    "title": "AI builder",
+    "bio": "",
+    "avatar": "pic/头像.jpg",
+    "github": "https://github.com/Lexiovo",
+    "email": "mailto:lexi_12122024@126.com"
+  },
+  "fundamental": [
+    {
+      "title": " attention is all you need",
+      "url": "https://youtu.be/7xTGNNLPyMI?si=XD7aNC2aZ1tmNR82",
+      "duration": "45分钟",
+      "notes": "深入理解了Transformer架构的核心思想，attention机制如何解决了传统RNN的长依赖问题。",
+      "category": "大模型"
+    }
+  ],
+  "works": [
+    {
+      "name": "示例项目",
+      "url": "https://github.com/yourusername/demo-project",
+      "status": "completed",
+      "description": "这是一个示例项目，用于展示作品卡片的基本结构。",
+      "tech": ["Python", "React"],
+      "category": "AI工具"
+    },
+    {
+      "name": "进行中的项目",
+      "url": "https://github.com/yourusername/wip-project",
+      "status": "in_progress",
+      "description": "正在开发中的项目，展示进行中的状态样式。",
+      "tech": ["Vue.js", "Node.js"],
+      "category": "数据分析"
+    }
+  ]
+}

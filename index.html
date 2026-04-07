@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI builder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="avatar" id="avatar">
+                    <img src="pic/头像.jpg" alt="梁欣" id="avatar-img">
+                </div>
+                <h1 class="hero-name" id="profile-name">梁欣</h1>
+                <p class="hero-title" id="profile-title">AI builder</p>
+                <p class="hero-bio" id="profile-bio"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="container">
+            <div class="nav-inner">
+                <div class="nav-brand"></div>
+                <ul class="nav-links">
+                    <li><a href="#fundamental" class="nav-link active" data-section="fundamental">FUNDAMENTAL</a></li>
+                    <li><a href="#works" class="nav-link" data-section="works">WORK</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Fundamental Section -->
+        <section id="fundamental" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">底层原理学习</h2>
+                    <p class="section-desc">深入理解AI核心技术，建立扎实的产品思维基础</p>
+                    <div class="search-box">
+                        <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM19 19l-4.35-4.35" stroke="#6B6560" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <input type="text" class="search-input" id="fundamental-search" placeholder="搜索视频标题...">
+                    </div>
+                </div>
+                <div class="cards-grid" id="fundamental-grid">
+                    <!-- 内容通过JS加载 -->
+                </div>
+                <div class="empty-state" id="fundamental-empty" style="display: none;">
+                    <p>没有找到匹配的内容</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Section -->
+        <section id="works" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">项目作品</h2>
+                    <p class="section-desc">实践出真知，用项目验证想法、积累经验</p>
+                    <div class="search-box">
+                        <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM19 19l-4.35-4.35" stroke="#6B6560" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <input type="text" class="search-input" id="works-search" placeholder="搜索项目名称...">
+                    </div>
+                </div>
+                <div class="cards-grid" id="works-grid">
+                    <!-- 内容通过JS加载 -->
+                </div>
+                <div class="empty-state" id="works-empty" style="display: none;">
+                    <p>没有找到匹配的内容</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect width="32" height="32" rx="8" fill="#D97706"/>
+                        <path d="M16 8L19 13.5L24 16L19 18.5L16 24L13 18.5L8 16L13 13.5L16 8Z" fill="white"/>
+                    </svg>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/Lexiovo" class="footer-link" id="link-github" target="_blank">GitHub</a>
+                    <span class="footer-divider">·</span>
+                    <span class="footer-email">lexi_12122024@126.com</span>
+                </div>
+                <div class="footer-wish">
+                    <img src="pic/ceiling.jpg" alt="小猫" class="wish-cat cat-left">
+                    <span class="wish-text">世界和平 人民幸福</span>
+                    <img src="pic/瘦瘦.png" alt="小猫" class="wish-cat cat-right">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
